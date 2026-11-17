@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  background: #f3ede4;
+  color: #1c1612;
+  font: 18px/1.5 Georgia, "Iowan Old Style", Palatino, serif;
+}
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+a { color: #b42318; }
+h1 { font-size: 2.4rem; line-height: 1.1; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+.button {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background: #e23d2b;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.8rem 1.1rem;
+  border-radius: 999px;
+}
