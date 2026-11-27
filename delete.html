@@ -1,26 +1,1012 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Delete your Kitty account</title>
-    <link rel="stylesheet" href="./legal.css" />
-  </head>
-  <body>
-    <main>
-      <nav>
-        <a href="./index.html">Home</a>
-        <a href="./privacy.html">Privacy</a>
-        <a href="./terms.html">Terms</a>
-      </nav>
-      <h1>Delete your account</h1>
-      <p>You can ask Kitty to delete your account and the data stored with it without opening the app and without signing in.</p>
-      <h2>In the app</h2>
-      <p>Open Settings and choose Delete my account. That removes the profile, throws, chats, and photos.</p>
-      <h2>Without the app</h2>
-      <p>Email privacy@kitty.app with the subject "Delete my Kitty account" and the email address you used to sign up. We delete the account and the profile, messages, photos, and reports tied to it.</p>
-      <p>Use an inbox you can read before you submit the app to a store. If privacy@kitty.app is not yours, replace it in this page and in the app before launch.</p>
-      <a class="button" href="mailto:privacy@kitty.app?subject=Delete%20my%20Kitty%20account">Email a deletion request</a>
-    </main>
-  </body>
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F4EDE4">
+    <meta name="description" content="Request permanent deletion of your Kitty account and associated personal information without signing in.">
+    <title>Delete Your Account | Kitty</title>
+
+    <style>
+        :root {
+            --cream: #F4EDE4;
+            --coral: #E0442F;
+            --coral-dark: #A92F20;
+            --ink: #29251F;
+            --muted: #6B6055;
+            --surface: #FFFDF8;
+            --border: #DDD2C4;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            overflow-wrap: break-word;
+        }
+
+        .container {
+            width: min(100% - 40px, 760px);
+            margin-inline: auto;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            padding-block: 22px;
+        }
+
+        .brand {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 38px;
+            font-weight: bold;
+            letter-spacing: -2px;
+            line-height: 1;
+            text-decoration: none;
+            color: var(--coral);
+        }
+
+        nav {
+            display: flex;
+            gap: 10px 22px;
+            flex-wrap: wrap;
+            font-size: 14px;
+        }
+
+        nav a {
+            text-decoration: none;
+        }
+
+        nav a[aria-current="page"] {
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        a {
+            color: var(--coral-dark);
+            text-underline-offset: 3px;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid var(--coral);
+            outline-offset: 4px;
+        }
+
+        h1, h2, h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: normal;
+            line-height: 1.25;
+        }
+
+        h1 {
+            font-size: clamp(38px, 7vw, 58px);
+            letter-spacing: -1.6px;
+            margin: 12px 0 20px;
+        }
+
+        h2 {
+            font-size: clamp(25px, 4vw, 30px);
+            margin: 0 0 15px;
+        }
+
+        h3 {
+            font-size: 22px;
+            margin: 24px 0 10px;
+        }
+
+        p {
+            margin: 0 0 16px;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li + li {
+            margin-top: 9px;
+        }
+
+        .hero {
+            padding: 56px 0 25px;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--coral-dark);
+        }
+
+        .accent-line {
+            height: 4px;
+            width: 55px;
+            border-radius: 3px;
+            background: var(--coral);
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .meta {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+
+        .option {
+            color: var(--coral-dark);
+            font-weight: 700;
+            font-size: 12px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .notice {
+            border-left: 4px solid var(--coral);
+            border-radius: 0 10px 10px 0;
+            background: var(--surface);
+            padding: 17px 20px;
+            margin-bottom: 24px;
+            font-size: 14px;
+        }
+
+        .notice p:last-child {
+            margin-bottom: 0;
+        }
+
+        label {
+            display: block;
+            font-weight: 650;
+            margin: 20px 0 7px;
+        }
+
+        input[type="email"],
+        textarea {
+            display: block;
+            width: 100%;
+            border: 1px solid #B6A89A;
+            border-radius: 10px;
+            background: #FFFFFF;
+            color: var(--ink);
+            font: inherit;
+            font-size: 16px;
+            padding: 13px 14px;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #756A60;
+            opacity: 1;
+        }
+
+        .hint {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 7px;
+        }
+
+        .checkbox-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 24px 0;
+        }
+
+        .checkbox-row input {
+            width: 20px;
+            height: 20px;
+            flex: 0 0 20px;
+            margin-top: 4px;
+            accent-color: var(--coral-dark);
+            cursor: pointer;
+        }
+
+        .checkbox-row label {
+            font-size: 14px;
+            font-weight: 500;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            border: 0;
+            border-radius: 11px;
+            background: var(--coral-dark);
+            color: #FFFFFF;
+            font: inherit;
+            font-weight: 650;
+            min-height: 52px;
+            padding: 14px 22px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #882519;
+        }
+
+        .secondary-button {
+            background: transparent;
+            color: var(--coral-dark);
+            border: 1px solid var(--coral-dark);
+            margin-top: 12px;
+        }
+
+        .secondary-button:hover {
+            background: var(--cream);
+        }
+
+        .form-status {
+            font-size: 14px;
+            color: var(--ink);
+            margin-top: 16px;
+        }
+
+        .form-status:empty {
+            display: none;
+        }
+
+        .email-preview {
+            margin-top: 20px;
+            padding: 17px;
+            background: var(--cream);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 14px;
+        }
+
+        .email-preview p {
+            margin-bottom: 8px;
+        }
+
+        .email-preview pre {
+            font: inherit;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            margin: 12px 0;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        .section {
+            padding: 28px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .muted {
+            color: var(--muted);
+        }
+
+        footer {
+            padding: 36px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        footer .brand {
+            display: inline-block;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 12px;
+            background: var(--surface);
+            padding: 10px 16px;
+            z-index: 10;
+        }
+
+        .skip-link:focus {
+            top: 12px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: calc(100% - 32px);
+            }
+
+            .hero {
+                padding-top: 38px;
+            }
+
+            .card {
+                padding: 22px 18px;
+            }
+
+            .header-inner {
+                padding-block: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Kitty">kitty.</a>
+
+        <nav aria-label="Legal navigation">
+            <a href="privacy.html">Privacy</a>
+
+            <a href="delete.html" aria-current="page">
+                Delete account
+            </a>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="container">
+
+    <div class="hero">
+
+        <div class="eyebrow">Your account. Your choice.</div>
+
+        <h1>Delete your Kitty account.</h1>
+
+        <div class="accent-line"></div>
+
+        <p class="intro">
+            You're always in control of your account and personal
+            information. If you decide Kitty is no longer for you,
+            you can request permanent account deletion at any time.
+        </p>
+
+        <p>
+            <strong>
+                No sign-in or app installation is required to
+                request deletion from this page.
+            </strong>
+        </p>
+
+        <p class="meta">
+            Last updated:
+            <time datetime="2026-11-27">27 November 2026</time>
+            <br>
+            Android available now &middot; iOS coming soon
+        </p>
+
+    </div>
+
+
+    <section class="card" aria-labelledby="in-app-heading">
+
+        <div class="option">Option 1</div>
+
+        <h2 id="in-app-heading">Delete from the app</h2>
+
+        <p>If you still have Kitty installed:</p>
+
+        <ol>
+            <li>Open the Kitty app.</li>
+            <li>Go to <strong>Settings</strong>.</li>
+            <li>Select <strong>Delete account</strong>.</li>
+            <li>Follow the confirmation instructions.</li>
+        </ol>
+
+        <p class="muted">
+            This starts the permanent account deletion process.
+            It is not simply a temporary account deactivation.
+        </p>
+
+    </section>
+
+    <section class="card" aria-labelledby="request-heading">
+
+        <div class="option">Option 2</div>
+
+        <h2 id="request-heading">Request deletion here</h2>
+
+        <p>
+            Already uninstalled Kitty or cannot access your account?
+            You can send us a deletion request using the form below.
+        </p>
+
+        <p>
+            Please use the email address associated with your
+            Kitty account so we can locate your information.
+        </p>
+
+        <form id="delete-form" action="mailto:soorajinrvs@gmail.com?subject=Delete%20my%20Kitty%20account"
+              method="get" hidden>
+
+            <label for="email">
+                Your registered email address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                inputmode="email"
+                autocapitalize="none"
+                spellcheck="false"
+                maxlength="254"
+                aria-describedby="email-hint"
+                required
+            >
+
+            <p class="hint" id="email-hint">
+                Enter the email address you used to create
+                your Kitty account.
+            </p>
+
+            <label for="reason">
+                Reason for leaving
+                <span class="muted">(optional)</span>
+            </label>
+
+            <textarea
+                id="reason"
+                name="reason"
+                rows="4"
+                maxlength="1000"
+                placeholder="You can tell us why you're leaving, if you would like to."
+                aria-describedby="reason-hint"
+            ></textarea>
+
+            <p class="hint" id="reason-hint">
+                You do not need to provide a reason.
+                Please do not include passwords, verification
+                codes or sensitive personal information.
+            </p>
+
+            <div class="checkbox-row">
+
+                <input
+                    type="checkbox"
+                    id="confirm"
+                    name="confirm"
+                    required
+                >
+
+                <label for="confirm">
+                    I confirm that I want to permanently delete
+                    my Kitty account and associated personal
+                    information, subject to lawful retention
+                    requirements.
+                </label>
+
+            </div>
+
+            <button type="submit">
+                Open email deletion request
+            </button>
+
+            <p class="hint">
+                This opens your email application with a
+                prepared deletion request. You must send
+                the email yourself to complete the request.
+            </p>
+
+            <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+            ></div>
+
+            <div
+                class="email-preview"
+                id="email-preview"
+                hidden
+            >
+                <p>
+                    <strong>Email application didn't open?</strong>
+                </p>
+
+                <p>
+                    Copy the message below and send it manually
+                    from your email account.
+                </p>
+
+                <p>
+                    <strong>To:</strong> soorajinrvs@gmail.com
+                </p>
+
+                <p>
+                    <strong>Subject:</strong> Delete my Kitty account
+                </p>
+
+                <pre id="email-body"></pre>
+
+                <button
+                    type="button"
+                    id="copy-button"
+                    class="secondary-button"
+                >
+                    Copy email message
+                </button>
+            </div>
+
+        </form>
+
+        <noscript>
+            <div class="notice">
+                JavaScript is disabled. You can still request
+                deletion by emailing us directly using the
+                link below.
+            </div>
+        </noscript>
+
+        <h3>Prefer to email us directly?</h3>
+
+        <p>
+            Send an email to:
+            <br>
+
+            <a href="mailto:soorajinrvs@gmail.com?subject=Delete%20my%20Kitty%20account">
+                soorajinrvs@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Use the subject <strong>Delete my Kitty account</strong>
+            and include your registered email address and a
+            statement confirming that you want your account
+            permanently deleted.
+        </p>
+
+        <p class="hint">
+            This webpage does not store your form entries,
+            use cookies or transmit your information to an
+            external form service. Your request is sent only
+            when you send the email from your email application.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>What happens after I request deletion?</h2>
+
+        <ol>
+            <li>
+                <strong>We receive your request.</strong><br>
+                Our team reviews your email and locates
+                the associated Kitty account.
+            </li>
+
+            <li>
+                <strong>We verify account ownership.</strong><br>
+                We may ask you to confirm your request using
+                the registered email address or another
+                reasonable verification method. This protects
+                your account from unauthorised deletion.
+            </li>
+
+            <li>
+                <strong>We permanently delete your account.</strong><br>
+                Once the request has been verified, we begin
+                deleting or irreversibly de-identifying the
+                personal information associated with your account.
+            </li>
+
+            <li>
+                <strong>We complete the request.</strong><br>
+                Account deletion will be completed within
+                30 days of verification, subject to limited
+                lawful retention exceptions. We will confirm
+                completion and explain any applicable exceptions.
+            </li>
+        </ol>
+
+        <p>
+            You will not be required to reinstall Kitty or
+            sign in to complete an email-based deletion request.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>What information is deleted?</h2>
+
+        <p>
+            When your Kitty account is permanently deleted,
+            we delete or irreversibly de-identify the following
+            information held in the active systems we control,
+            where applicable:
+        </p>
+
+        <ul>
+            <li>
+                Your account, authentication record,
+                email address and user identifier.
+            </li>
+
+            <li>
+                Your first name, age information,
+                profile description and preferences.
+            </li>
+
+            <li>
+                Your profile photographs and private selfies.
+            </li>
+
+            <li>
+                Your activity intentions, throws, catches
+                and match history.
+            </li>
+
+            <li>
+                Your chat messages and other content
+                held in systems we control.
+            </li>
+
+            <li>
+                Your associated approximate location
+                and availability information.
+            </li>
+
+            <li>
+                Device notification tokens associated
+                with your account.
+            </li>
+
+            <li>
+                Other account-related personal information
+                that is no longer reasonably necessary.
+            </li>
+        </ul>
+
+        <p>
+            We also instruct relevant service providers,
+            including our account and storage provider,
+            to delete or de-identify associated information
+            where applicable.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>What information may be retained?</h2>
+
+        <p>
+            In limited circumstances, we may need to retain
+            certain records after your account has been deleted,
+            where reasonably necessary and permitted by law.
+        </p>
+
+        <ul>
+            <li>
+                Records required by legal or regulatory obligations.
+            </li>
+
+            <li>
+                Safety reports and evidence related to
+                serious misconduct, harassment or abuse.
+            </li>
+
+            <li>
+                Limited records needed to prevent fraud,
+                security threats or serious repeated abuse.
+            </li>
+
+            <li>
+                Information reasonably necessary to resolve
+                complaints, disputes or legal claims.
+            </li>
+
+            <li>
+                Restricted backup copies until they are
+                removed through secure backup rotation.
+            </li>
+        </ul>
+
+        <p>
+            Retained information is restricted to the purpose
+            for which it must be kept. It is not used to restore
+            your active profile or provide unrelated services.
+        </p>
+
+        <p>
+            We remove retained personal information when the
+            lawful reason for keeping it ends.
+        </p>
+
+        <p>
+            The applicable retention arrangements are explained
+            in our <a href="privacy.html#retention">Privacy Policy</a>.
+        </p>
+
+        <p>
+            We may retain properly de-identified information
+            that can no longer reasonably identify you.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>How long does deletion take?</h2>
+
+        <p>
+            <strong>
+                Within 30 days of verifying your request.
+            </strong>
+        </p>
+
+        <p>
+            This timeframe applies to deletion or irreversible
+            de-identification of account information in the
+            active systems we control.
+        </p>
+
+        <p>
+            Restricted backup copies may remain until the
+            applicable backup rotation period expires.
+            Limited records may also be retained for lawful
+            safety, security or legal purposes.
+        </p>
+
+        <p>
+            If a legal requirement or specific retention
+            exception affects your request, we will explain
+            it to you where we are permitted to do so.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Important things to know</h2>
+
+        <h3>Uninstalling is not account deletion</h3>
+
+        <p>
+            Removing Kitty from your phone does not automatically
+            delete your account or the information stored
+            on our systems.
+        </p>
+
+        <h3>Deletion is permanent</h3>
+
+        <p>
+            Once permanent deletion has been completed,
+            your previous profile, catches, matches and
+            conversations cannot be restored through Kitty.
+        </p>
+
+        <h3>Information saved by other people</h3>
+
+        <p>
+            We cannot remove messages, photographs or screenshots
+            that other people have already saved or copied
+            outside systems we control.
+        </p>
+
+        <h3>Payments and subscriptions</h3>
+
+        <p>
+            The current version of Kitty does not offer paid
+            subscriptions or in-app purchases.
+        </p>
+
+        <p>
+            If subscriptions are introduced in a future version,
+            deleting a Kitty account may not automatically
+            cancel a subscription billed through an app store.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Need help?</h2>
+
+        <p>
+            If you no longer have access to your registered
+            email address, have questions about your deletion
+            request or need help with account ownership
+            verification, please contact us.
+        </p>
+
+        <p>
+            <strong>Privacy contact:</strong><br>
+
+            <a href="mailto:soorajinrvs@gmail.com">
+                soorajinrvs@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>App operator:</strong><br>
+            Kitty is operated by Sooraj Santhosh, Perth,
+            Western Australia.
+            <br>
+            Contact:
+            <a href="mailto:soorajinrvs@gmail.com">
+                soorajinrvs@gmail.com
+            </a>
+        </p>
+
+        <p>
+            For more information about how Kitty collects,
+            uses and protects your information, read our
+            <a href="privacy.html">Privacy Policy</a>.
+        </p>
+
+        <p>
+            Thank you for giving Kitty a try.
+            We wish you all the best with your future connections.
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="container">
+
+    <a class="brand" href="index.html" aria-label="Kitty">kitty.</a>
+
+    <p>Good company starts nearby.</p>
+
+    <p>
+        <a href="privacy.html">Privacy Policy</a>
+        &nbsp;&middot;&nbsp;
+        <a href="delete.html">Delete account</a>
+    </p>
+
+    <p>
+        Android available now &middot; iOS coming soon
+        <br>
+        For adults aged 18 and over.
+    </p>
+
+    <p>&copy; 2026 Kitty. All rights reserved.</p>
+
+</footer>
+
+<script>
+    (function () {
+        "use strict";
+
+        const PRIVACY_EMAIL = "soorajinrvs@gmail.com";
+        const SUBJECT = "Delete my Kitty account";
+
+        const form = document.getElementById("delete-form");
+        const emailInput = document.getElementById("email");
+        const reasonInput = document.getElementById("reason");
+        const status = document.getElementById("form-status");
+        const preview = document.getElementById("email-preview");
+        const previewBody = document.getElementById("email-body");
+        const copyButton = document.getElementById("copy-button");
+
+        let preparedMessage = "";
+
+        form.hidden = false;
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            if (!form.reportValidity()) {
+                return;
+            }
+
+            const email = emailInput.value.trim();
+            const reason = reasonInput.value.trim();
+
+            preparedMessage = [
+                "Hello Kitty Privacy Team,",
+                "",
+                "I would like to request permanent deletion of my Kitty account and associated personal information.",
+                "",
+                "Registered email address: " + email,
+                "",
+                "Reason for leaving: " + (reason || "Not provided."),
+                "",
+                "I confirm that I want my account and associated personal information permanently deleted, subject to applicable lawful retention requirements.",
+                "",
+                "Please let me know if you require any reasonable verification of my account ownership.",
+                "",
+                "Please confirm when my account deletion has been completed and advise me of any applicable retention exceptions.",
+                "",
+                "Thank you."
+            ].join("\r\n");
+
+            // Display a manual fallback without storing the data.
+            // textContent prevents user-entered HTML from executing.
+            previewBody.textContent = preparedMessage;
+            preview.hidden = false;
+
+            status.textContent =
+                "Your request is prepared. If your email application " +
+                "opens, review the message and press Send. Your " +
+                "request has not been submitted by this webpage.";
+
+            const mailto =
+                "mailto:" + PRIVACY_EMAIL +
+                "?subject=" + encodeURIComponent(SUBJECT) +
+                "&body=" + encodeURIComponent(preparedMessage);
+
+            // Open the user's email application.
+            // No network request or external form service is used.
+            window.location.href = mailto;
+        });
+
+        copyButton.addEventListener("click", async function () {
+            if (!preparedMessage) {
+                return;
+            }
+
+            try {
+                if (!navigator.clipboard ||
+                    !window.isSecureContext) {
+                    throw new Error("Clipboard unavailable");
+                }
+
+                await navigator.clipboard.writeText(preparedMessage);
+
+                status.textContent =
+                    "Email message copied. Paste it into a new " +
+                    "email addressed to " + PRIVACY_EMAIL +
+                    " with the subject: " + SUBJECT + ".";
+
+            } catch (error) {
+                status.textContent =
+                    "Automatic copying is unavailable. Please " +
+                    "select and copy the prepared message manually.";
+            }
+        });
+
+        // Invalidate the prepared message if the user edits the form.
+        form.addEventListener("input", function () {
+            preparedMessage = "";
+            previewBody.textContent = "";
+            preview.hidden = true;
+            status.textContent = "";
+        });
+
+    }());
+</script>
+
+</body>
 </html>

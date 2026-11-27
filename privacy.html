@@ -1,34 +1,1382 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kitty privacy</title>
-    <link rel="stylesheet" href="./legal.css" />
-  </head>
-  <body>
-    <main>
-      <nav>
-        <a href="./index.html">Home</a>
-        <a href="./terms.html">Terms</a>
-        <a href="./delete.html">Delete account</a>
-      </nav>
-      <h1>Privacy</h1>
-      <p>This notice explains what Kitty stores and who can see it.</p>
-      <h2>What this is</h2>
-      <p>Kitty matches one adult with one nearby adult who wants the same plan, such as coffee, a walk, drinks, dinner, a date, or sports.</p>
-      <h2>What we store</h2>
-      <p>You give a display name, a date of birth, a gender, and who you want to meet. The date of birth only confirms you are 18 or older. Other people do not see it. After a catch they see an age, not the date. An optional short line can appear on a catch. It is not shown on the map.</p>
-      <h2>Location</h2>
-      <p>Kitty asks for approximate location only when you throw, and only while the app is in use. The point is rounded to about 100 meters before it is saved. Other people never receive that point, a street, or an address. They see a distance band, such as "right nearby" or "a short walk away".</p>
-      <h2>Photos</h2>
-      <p>A photo is optional. A match can see it only after a catch. A verification selfie stays in your private folder. A match cannot open it. We do not read location from the picture, and we do not try to recognize your face.</p>
-      <h2>Who can see a row</h2>
-      <p>The app calls specific functions with a public client key. It does not let other people read the throws table, your birth date, or an exact distance in meters.</p>
-      <h2>How long a throw lasts</h2>
-      <p>An open throw expires about 20 minutes after it is thrown.</p>
-      <h2>Delete your account</h2>
-      <p>In the app, open Settings and choose Delete my account. You can also use the <a href="./delete.html">account deletion page</a> or email privacy@kitty.app with the subject "Delete my Kitty account" and the email you used to sign up. Replace privacy@kitty.app with an inbox you read before you submit the app to a store.</p>
-    </main>
-  </body>
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F4EDE4">
+    <meta name="description" content="Learn how Kitty collects, uses, protects and deletes your personal information.">
+    <title>Privacy Policy | Kitty</title>
+
+    <style>
+        :root {
+            --cream: #F4EDE4;
+            --coral: #E0442F;
+            --coral-dark: #A92F20;
+            --ink: #29251F;
+            --muted: #6B6055;
+            --surface: #FFFDF8;
+            --border: #DDD2C4;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 24px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+            overflow-wrap: break-word;
+        }
+
+        .container {
+            width: min(100% - 40px, 820px);
+            margin-inline: auto;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            padding-block: 22px;
+        }
+
+        .brand {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 38px;
+            font-weight: bold;
+            letter-spacing: -2px;
+            line-height: 1;
+            color: var(--coral);
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 22px;
+            font-size: 14px;
+        }
+
+        nav a {
+            text-decoration: none;
+        }
+
+        nav a[aria-current="page"] {
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        a {
+            color: var(--coral-dark);
+            text-underline-offset: 3px;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--coral);
+            outline-offset: 5px;
+            border-radius: 3px;
+        }
+
+        .hero {
+            padding: 60px 0 32px;
+        }
+
+        .eyebrow {
+            color: var(--coral-dark);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        h1, h2, h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.25;
+            font-weight: normal;
+        }
+
+        h1 {
+            font-size: clamp(40px, 7vw, 64px);
+            letter-spacing: -1.8px;
+            margin: 12px 0 18px;
+        }
+
+        h2 {
+            font-size: clamp(25px, 4vw, 31px);
+            margin: 0 0 18px;
+        }
+
+        h3 {
+            font-size: 22px;
+            margin: 24px 0 10px;
+        }
+
+        p {
+            margin: 0 0 16px;
+        }
+
+        li + li {
+            margin-top: 9px;
+        }
+
+        ul, ol {
+            padding-left: 23px;
+        }
+
+        .intro {
+            font-size: 18px;
+            color: var(--muted);
+            max-width: 650px;
+        }
+
+        .meta {
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 20px;
+        }
+
+        .accent-line {
+            width: 55px;
+            height: 4px;
+            background: var(--coral);
+            border-radius: 3px;
+            margin-bottom: 25px;
+        }
+
+        .notice {
+            padding: 18px 22px;
+            background: var(--surface);
+            border-left: 4px solid var(--coral);
+            border-radius: 0 12px 12px 0;
+            font-size: 14px;
+            margin-bottom: 28px;
+        }
+
+        .notice p:last-child {
+            margin-bottom: 0;
+        }
+
+        .summary {
+            padding: 26px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            margin-bottom: 32px;
+        }
+
+        .summary ul {
+            margin-bottom: 0;
+        }
+
+        .contents {
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 36px;
+        }
+
+        .contents ol {
+            columns: 2;
+            column-gap: 40px;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .contents li {
+            break-inside: avoid;
+            margin: 0 0 10px;
+        }
+
+        section {
+            padding: 30px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .data-list {
+            margin: 20px 0;
+        }
+
+        .data-list dt {
+            font-weight: 700;
+            color: var(--ink);
+            margin-top: 16px;
+        }
+
+        .data-list dd {
+            margin: 3px 0 15px;
+            color: var(--muted);
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--coral-dark);
+            color: #FFFFFF;
+            border-radius: 10px;
+            padding: 13px 22px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 8px 0;
+        }
+
+        .button:hover {
+            background: #882519;
+        }
+
+        footer {
+            padding: 36px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        footer .brand {
+            display: inline-block;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 12px;
+            padding: 10px 16px;
+            background: var(--surface);
+            z-index: 10;
+        }
+
+        .skip-link:focus {
+            top: 12px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: calc(100% - 32px);
+            }
+
+            .hero {
+                padding-top: 40px;
+            }
+
+            .contents ol {
+                columns: 1;
+            }
+
+            .summary, .contents {
+                padding: 20px;
+            }
+
+            .header-inner {
+                padding-block: 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Kitty">kitty.</a>
+
+        <nav aria-label="Legal navigation">
+            <a href="privacy.html" aria-current="page">Privacy</a>
+            <a href="delete.html">Delete account</a>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="container">
+
+    <div class="hero">
+        <div class="eyebrow">Your privacy matters</div>
+
+        <h1>Privacy Policy.</h1>
+
+        <div class="accent-line"></div>
+
+        <p class="intro">
+            Meeting new people should feel natural, enjoyable and
+            comfortable. Understanding what happens to your personal
+            information should be just as simple.
+        </p>
+
+        <p class="meta">
+            Last updated:
+            <time datetime="2026-11-27">27 November 2026</time>
+            <br>
+            Effective date: 27 November 2026
+            <br>
+            Android available now &middot; iOS coming soon &middot; 18+
+        </p>
+    </div>
+
+
+    <div class="summary">
+        <h2>Privacy at a glance</h2>
+
+        <ul>
+            <li>Kitty is only for people aged 18 and over.</li>
+
+            <li>We do not sell your personal information.</li>
+
+            <li>Kitty does not display advertisements or track you
+                across other companies' apps.</li>
+
+            <li>We use approximate location, not precise GPS location.</li>
+
+            <li>Location access is optional and used only during
+                foreground throwing interactions.</li>
+
+            <li>Your date of birth is not shown to other members.</li>
+
+            <li>Your private selfie is not used for facial recognition.</li>
+
+            <li>You can permanently delete your account without
+                reinstalling Kitty or signing in.</li>
+        </ul>
+    </div>
+
+    <div class="contents">
+        <h2>What's covered</h2>
+
+        <ol>
+            <li><a href="#about">Who we are</a></li>
+            <li><a href="#collection">Information we collect</a></li>
+            <li><a href="#location">Location and the map</a></li>
+            <li><a href="#sensitive">Sensitive information</a></li>
+            <li><a href="#ai">Artificial intelligence</a></li>
+            <li><a href="#photos">Photos and selfies</a></li>
+            <li><a href="#use">How we use information</a></li>
+            <li><a href="#sharing">Sharing and service providers</a></li>
+            <li><a href="#safety">Safety and age requirements</a></li>
+            <li><a href="#rights">Your rights and choices</a></li>
+            <li><a href="#retention">How long we keep information</a></li>
+            <li><a href="#security">Security and data breaches</a></li>
+            <li><a href="#contact">Contact and complaints</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
+        </ol>
+    </div>
+
+    <section id="about">
+        <h2>1. Who we are</h2>
+
+        <p>
+            Kitty is an adults-only mobile app that helps people connect
+            with others nearby who are interested in the same activity,
+            whether that is coffee, a walk, drinks, dinner, a date,
+            sport or simply spending time together.
+        </p>
+
+        <p>
+            Kitty uses a playful digital ball-of-yarn interaction.
+            Members can express an activity intention and connect through
+            a throw-and-catch experience on an approximate map.
+        </p>
+
+        <p>
+            Kitty is currently available on Android, with an iOS
+            version coming soon.
+        </p>
+
+        <dl class="data-list">
+            <dt>App operator</dt>
+            <dd>
+                Kitty is operated by Sooraj Santhosh, Perth,
+                Western Australia.
+            </dd>
+
+            <dt>Privacy contact</dt>
+            <dd>
+                <a href="mailto:soorajinrvs@gmail.com">
+                    soorajinrvs@gmail.com
+                </a>
+            </dd>
+        </dl>
+
+        <p>
+            In this policy, "Kitty", "we", "our" and "us" refer to
+            the operator of the Kitty app.
+        </p>
+
+        <p>
+            We aim to handle personal information consistently with
+            the Australian Privacy Act 1988 (Cth) and the Australian
+            Privacy Principles (APPs), to the extent they apply to us.
+            We also aim to use these principles as our privacy baseline
+            where they do not otherwise legally apply.
+        </p>
+    </section>
+
+    <section id="collection">
+        <h2>2. Information we collect</h2>
+
+        <p>
+            We collect information reasonably needed to provide,
+            maintain and protect Kitty. Some information is necessary
+            to create an account, while other information is optional.
+        </p>
+
+        <dl class="data-list">
+
+            <dt>Account information</dt>
+            <dd>
+                Your email address, first name, account identifier,
+                date-of-birth or age confirmation, and information
+                needed to authenticate and manage your account.
+                This helps us provide account access, confirm age
+                eligibility and maintain account security.
+            </dd>
+
+            <dt>Profile information</dt>
+            <dd>
+                Your first name, optional profile photograph,
+                short profile description and any preferences
+                you choose to provide. Your first name may appear
+                on the map and after a catch. Your date of birth
+                is not displayed to other members.
+            </dd>
+
+            <dt>Activity intentions and connections</dt>
+            <dd>
+                Information needed to operate your selected activity,
+                throws, catches, matches and related connection records.
+                We use this information to provide Kitty's
+                meet-up features.
+            </dd>
+
+            <dt>Approximate location</dt>
+            <dd>
+                If you allow location access, Kitty uses approximate
+                location during foreground throwing interactions.
+                Location is optional. You can instead use a sample
+                neighbourhood to explore the experience.
+            </dd>
+
+            <dt>Photos and private selfies</dt>
+            <dd>
+                Photographs you choose to provide, including your
+                optional profile photo and private selfie.
+                A matched member may see your profile photo after
+                a catch. Your private selfie is not shared with
+                other members.
+            </dd>
+
+            <dt>Messages and other content</dt>
+            <dd>
+                Your short profile description, chat messages and
+                other content you voluntarily provide. Chats are
+                intended for the other person in the relevant catch,
+                subject to necessary safety or lawful review.
+            </dd>
+
+            <dt>Notification information</dt>
+            <dd>
+                If you allow notifications after your first catch,
+                we may collect a device push token so we can deliver
+                notifications about catches and messages.
+            </dd>
+
+            <dt>Safety and support information</dt>
+            <dd>
+                Reports, blocked-account records, relevant safety
+                evidence, moderation decisions and communications
+                you send to us for help.
+            </dd>
+
+            <dt>Essential technical information</dt>
+            <dd>
+                Our hosting and authentication services may process
+                necessary connection and security information, such
+                as IP addresses and authentication events, to operate
+                and protect your account.
+            </dd>
+
+        </dl>
+
+        <h3>Information we do not collect for current features</h3>
+
+        <ul>
+            <li>Precise GPS location.</li>
+            <li>Background location or continuous movement history.</li>
+            <li>Contact lists or microphone recordings.</li>
+            <li>Facial recognition data or biometric face templates.</li>
+            <li>Advertising identifiers for targeted advertising.</li>
+            <li>Payment-card information or purchase information.</li>
+        </ul>
+
+        <p>
+            The current version does not use a separate analytics
+            product or dedicated crash-reporting service. We do not
+            track your activity across other companies' apps.
+        </p>
+
+        <p>
+            If new features or software providers introduce additional
+            collection, we will update this policy and relevant app-store
+            disclosures before enabling that collection.
+        </p>
+
+        <p>
+            Please avoid putting your home address, workplace address,
+            identity-document numbers, financial details or other
+            unnecessary personal information in your profile or messages.
+        </p>
+
+        <p>
+            If we receive information we did not request, we will
+            assess whether it is needed and delete or de-identify
+            unnecessary information where lawful and practicable.
+        </p>
+    </section>
+
+    <section id="location">
+        <h2>3. Approximate location and the live map</h2>
+
+        <p>
+            Kitty is designed to help people discover nearby
+            connections without revealing someone's exact location.
+        </p>
+
+        <p>
+            <strong>
+                We do not collect precise GPS coordinates in the
+                current Android version, and we do not show other
+                members your exact location.
+            </strong>
+        </p>
+
+        <p>
+            Android fine-location access is blocked in the current
+            version. Approximate location is rounded to around
+            100 metres for the location-based experience.
+            Other members receive a distance band rather than
+            your street address or exact distance.
+        </p>
+
+        <p>
+            Map positions are approximate. A map pin does not mean
+            that a person is physically standing at that exact point.
+        </p>
+
+        <h3>When location is used</h3>
+
+        <ul>
+            <li>
+                Location is used only during foreground throwing
+                interactions when you have granted permission.
+            </li>
+
+            <li>
+                Kitty does not collect location in the background.
+            </li>
+
+            <li>
+                You can disable location access through your phone's
+                permission settings at any time.
+            </li>
+
+            <li>
+                You can use a sample neighbourhood without providing
+                your actual location.
+            </li>
+
+            <li>
+                Some nearby matching features may be limited when
+                location permission is disabled.
+            </li>
+        </ul>
+
+        <h3>How long location is kept</h3>
+
+        <p>
+            Approximate location and availability information are
+            kept only for as long as reasonably necessary to operate
+            the relevant matching features.
+            Kitty does not build a continuous location history.
+        </p>
+
+        <h3>Phone movement and throwing</h3>
+
+        <p>
+            Where supported, movement of your phone may be used
+            to enable the shake or throw interaction.
+            Kitty does not use this information to build a movement
+            history.
+        </p>
+
+        <!-- Confirm whether motion processing is entirely on-device
+             before adding any stronger technical statement. -->
+
+        <h3>Important safety information</h3>
+
+        <p>
+            Approximate location reduces privacy risks but cannot
+            eliminate every risk. Repeated observations or information
+            you voluntarily share may reveal clues about where you are.
+        </p>
+
+        <p>
+            Never rely on a map pin as a personal safety guarantee.
+            Avoid sharing your address or other identifying location
+            details with someone you have just met.
+        </p>
+    </section>
+
+    <section id="sensitive">
+        <h2>4. Sensitive information and your choices</h2>
+
+        <p>
+            Some personal information, such as sexual orientation,
+            may be considered sensitive information under Australian
+            privacy law. We also treat other highly personal information,
+            including gender identity, with particular care.
+        </p>
+
+        <p>
+            Where Kitty offers optional sensitive profile fields,
+            we seek express and informed consent before collecting
+            sensitive information that requires such consent.
+        </p>
+
+        <p>
+            You do not need to disclose unnecessary sensitive
+            information to use Kitty. Optional information can
+            be removed through the relevant profile settings,
+            where available, or by contacting us.
+        </p>
+
+        <p>
+            We do not sell sensitive information or use it to create
+            targeted advertising profiles. We do not use government
+            identifiers as Kitty account identifiers.
+        </p>
+
+        <p>
+            Kitty does not perform automated biometric facial
+            recognition in its current version.
+        </p>
+    </section>
+
+    <section id="ai">
+        <h2>5. Artificial intelligence</h2>
+
+        <p>
+            The current version of Kitty does not include
+            AI-assisted profile onboarding.
+        </p>
+
+        <p>
+            If we introduce optional AI-assisted profile writing
+            in the future, we will explain what information is
+            processed, identify the relevant provider, disclose
+            applicable retention and training arrangements, and
+            ask for appropriate consent before enabling the feature.
+        </p>
+
+        <p>
+            Any future optional AI onboarding will provide a manual
+            alternative so that you can create your profile without
+            using AI.
+        </p>
+    </section>
+
+    <section id="photos">
+        <h2>6. Profile photos and private selfies</h2>
+
+        <p>
+            You can choose to add photographs to your Kitty account.
+            Providing a photo is optional in the current version.
+        </p>
+
+        <ul>
+            <li>
+                A matched member may see your profile photograph
+                after a catch.
+            </li>
+
+            <li>
+                Your private selfie is not displayed to other members.
+            </li>
+
+            <li>
+                Location metadata is removed from uploaded
+                photo files.
+            </li>
+
+            <li>
+                Kitty does not use facial recognition or create
+                biometric face templates.
+            </li>
+        </ul>
+
+        <p>
+            A photograph or selfie does not guarantee someone's
+            identity, intentions, behaviour or safety.
+        </p>
+
+        <p>
+            You can request removal of your photographs or
+            delete your account. Limited copies may be retained
+            where reasonably necessary and lawful for safety,
+            legal or dispute-related purposes.
+        </p>
+
+        <p>
+            If automated biometric verification is introduced in
+            the future, we will update this policy and seek separate,
+            explicit consent where required before performing
+            such checks.
+        </p>
+    </section>
+
+    <section id="use">
+        <h2>7. How we use your information</h2>
+
+        <p>We use personal information to:</p>
+
+        <ul>
+            <li>Create, authenticate and manage your account.</li>
+
+            <li>Confirm that you meet our 18+ age requirement.</li>
+
+            <li>Provide your profile and activity intentions.</li>
+
+            <li>Enable nearby matching, throws, catches and chats.</li>
+
+            <li>Deliver notifications you have allowed.</li>
+
+            <li>Prevent fraud, harassment, impersonation and abuse.</li>
+
+            <li>Investigate reports and enforce our community rules.</li>
+
+            <li>Respond to support enquiries and privacy requests.</li>
+
+            <li>Maintain app reliability, accessibility and security.</li>
+
+            <li>Comply with applicable legal obligations.</li>
+        </ul>
+
+        <h3>Notifications</h3>
+
+        <p>
+            Notifications are optional. Kitty requests notification
+            permission after your first catch.
+        </p>
+
+        <p>
+            Notifications use generic wording such as
+            "You have a catch" or "New message".
+            We do not include the sender's name or private
+            message content in the notification payload.
+        </p>
+
+        <p>
+            You can turn notifications off using your phone settings.
+            Essential account or security communications may still
+            be sent by email.
+        </p>
+
+        <h3>No advertising or data sales</h3>
+
+        <p>
+            Kitty does not display advertisements, sell personal
+            information, sell member profiles to data brokers or
+            track people across other companies' apps.
+        </p>
+
+        <p>
+            The current version does not offer in-app purchases
+            or paid subscriptions.
+        </p>
+
+        <p>
+            If optional promotional communications are introduced,
+            they will be sent only where permitted by law and in
+            accordance with your communication preferences.
+            You will be able to opt out.
+        </p>
+
+        <p>
+            We may use information that has been properly
+            de-identified to understand general service trends,
+            provided it cannot reasonably identify individuals.
+        </p>
+    </section>
+
+    <section id="sharing">
+        <h2>8. Sharing and service providers</h2>
+
+        <p>
+            We do not sell your information or provide it to
+            third parties for their own advertising, tracking
+            or unrelated commercial purposes.
+        </p>
+
+        <h3>Other Kitty members</h3>
+
+        <p>
+            Other members may see your first name, relevant
+            activity intention and approximate location information.
+            A matched member may see your profile photo after a catch.
+        </p>
+
+        <p>
+            Your messages are delivered to the person involved in
+            the relevant catch. They are not publicly displayed.
+            Authorised access may occur when reasonably necessary
+            to investigate a safety report or comply with law.
+        </p>
+
+        <p>
+            Your email address, date of birth, private selfie and
+            account authentication details are not intended for
+            display to other members.
+        </p>
+
+        <h3>Service providers</h3>
+
+        <p>
+            We use service providers to operate Kitty. These
+            providers process information needed to deliver
+            services on our behalf.
+        </p>
+
+        <dl class="data-list">
+
+            <dt>Supabase</dt>
+            <dd>
+                Provides authentication, database and storage
+                services. It may process account details,
+                profiles, photographs, matching records,
+                messages and essential technical information.
+            </dd>
+
+            <dt>Mobile notification providers</dt>
+            <dd>
+                Expo and applicable mobile notification services,
+                including Firebase Cloud Messaging for Android
+                where used, may process push tokens and generic
+                notification routing information.
+            </dd>
+
+            <dt>Support and operational services</dt>
+            <dd>
+                Where used, authorised email, hosting or support
+                providers may process information reasonably
+                necessary to respond to your enquiries and
+                operate Kitty securely.
+            </dd>
+
+        </dl>
+
+        <p>
+            We take reasonable steps to ensure that service providers
+            handle personal information appropriately, including
+            confidentiality, security and purpose restrictions.
+        </p>
+
+        <h3>Overseas processing</h3>
+
+        <p>
+            Some of our service providers may process or access
+            information outside Australia.
+        </p>
+
+        <p>
+            Where Australian Privacy Principle 8 applies, we take
+            reasonable steps to ensure overseas recipients handle
+            personal information consistently with applicable
+            Australian privacy requirements, subject to lawful
+            exceptions.
+        </p>
+
+        <p>
+            Overseas recipients may also be subject to laws in
+            their own countries.
+        </p>
+
+        <h3>Legal and safety disclosures</h3>
+
+        <p>
+            We may disclose limited information to police, regulators,
+            courts or other authorised parties when required or
+            permitted by law, or where necessary to respond to
+            serious safety threats or investigate serious misconduct.
+        </p>
+
+        <p>
+            We consider the legal basis for each disclosure and
+            limit the information provided to what is reasonably
+            necessary.
+        </p>
+    </section>
+
+    <section id="safety">
+        <h2>9. Safety, reports and age requirements</h2>
+
+        <p>
+            <strong>Kitty is strictly for people aged 18 and over.</strong>
+        </p>
+
+        <p>
+            We use an age gate during account creation.
+            We do not knowingly allow anyone under 18 to create
+            or maintain an account.
+        </p>
+
+        <p>
+            If we discover that someone is under 18, we will
+            disable their account and remove their personal
+            information, except for limited information that
+            must or may lawfully be retained for safety,
+            regulatory or legal reasons.
+        </p>
+
+        <h3>Reporting and blocking</h3>
+
+        <p>
+            Members can report inappropriate accounts or content
+            and block unwanted contact through Kitty's available
+            safety controls.
+        </p>
+
+        <p>
+            We may use reports, relevant messages and other evidence
+            to investigate harassment, scams, threats, impersonation,
+            inappropriate behaviour and other violations of our rules.
+        </p>
+
+        <p>
+            Access to safety records is restricted to authorised
+            people who reasonably need the information.
+        </p>
+
+        <p>
+            We may remove content, restrict visibility, suspend
+            accounts or cooperate with lawful investigations.
+        </p>
+
+        <p>
+            If you believe someone under 18 is using Kitty,
+            or you have a privacy-related safety concern,
+            please contact our privacy team.
+        </p>
+
+        <p>
+            If you are in immediate danger, contact local
+            emergency services. In Australia, call 000.
+        </p>
+    </section>
+
+    <section id="rights">
+        <h2>10. Your rights and choices</h2>
+
+        <p>
+            You can ask us to access personal information we hold
+            about you or correct information that is inaccurate,
+            incomplete or out of date.
+        </p>
+
+        <p>
+            You can also update available profile details in Kitty,
+            manage device permissions and remove optional information.
+        </p>
+
+        <p>
+            We may reasonably verify your identity before providing,
+            correcting or deleting information. We will respond
+            within a reasonable period and explain any lawful refusal
+            and available complaint options.
+        </p>
+
+        <p>
+            Where applicable, you can ask us to notify another
+            organisation of a correction to information we previously
+            disclosed to it.
+        </p>
+
+        <h3>Delete your account in Kitty</h3>
+
+        <ol>
+            <li>Open the Kitty app.</li>
+            <li>Go to Settings.</li>
+            <li>Select Delete account.</li>
+            <li>Follow the confirmation instructions.</li>
+        </ol>
+
+        <h3>Delete your account without the app</h3>
+
+        <p>
+            You do not need to reinstall Kitty or sign in to
+            request account deletion. Visit our account deletion
+            page and send us a request using your registered
+            email address.
+        </p>
+
+        <a class="button" href="delete.html">
+            Request account deletion
+        </a>
+
+        <p>
+            Following verification, we will delete or irreversibly
+            de-identify the account information we control within
+            30 days, subject to limited lawful exceptions described
+            in section 11.
+        </p>
+
+        <p>
+            We will also direct relevant service providers to delete
+            or de-identify associated information where applicable.
+        </p>
+
+        <p>
+            Messages and photographs already copied, saved or
+            screenshot by another person are outside our control.
+            We will remove or de-identify the copies we control
+            unless a lawful retention exception applies.
+        </p>
+
+        <p>
+            <strong>
+                Uninstalling Kitty does not automatically delete
+                your account or personal information.
+            </strong>
+        </p>
+
+        <h3>Other privacy choices</h3>
+
+        <ul>
+            <li>
+                Turn off location access through your device settings.
+            </li>
+
+            <li>
+                Disable push notifications through your device settings.
+            </li>
+
+            <li>
+                Remove optional profile information where available.
+            </li>
+
+            <li>
+                Withdraw optional consent by changing the relevant
+                settings or contacting us.
+            </li>
+
+            <li>
+                Report or block another member using Kitty's
+                safety controls.
+            </li>
+        </ul>
+
+        <p>
+            Withdrawing consent may affect features that reasonably
+            require the relevant information. It does not undo
+            processing that already lawfully occurred.
+        </p>
+    </section>
+
+    <section id="retention">
+        <h2>11. How long we keep your information</h2>
+
+        <p>
+            We keep identifiable personal information only for
+            as long as reasonably necessary to provide Kitty,
+            protect members, meet our legal obligations and
+            resolve legitimate disputes.
+        </p>
+
+        <dl class="data-list">
+
+            <dt>Account details and profile information</dt>
+            <dd>
+                While your account is active. Deleted or
+                irreversibly de-identified within 30 days
+                of a verified account deletion request,
+                subject to lawful exceptions.
+            </dd>
+
+            <dt>Photos and private selfies</dt>
+            <dd>
+                While needed for the relevant account feature.
+                Deleted within 30 days following verified account
+                deletion, unless a lawful exception applies.
+            </dd>
+
+            <dt>Activity intentions, catches and match history</dt>
+            <dd>
+                While reasonably needed to provide the relevant
+                features. Deleted or de-identified within
+                30 days following verified account deletion.
+            </dd>
+
+            <dt>Chat messages</dt>
+            <dd>
+                While reasonably needed to provide messaging.
+                Copies we control are deleted or irreversibly
+                de-identified within 30 days of verified account
+                deletion, except for necessary safety or legal records.
+            </dd>
+
+            <dt>Approximate location and availability</dt>
+            <dd>
+                Only while reasonably needed for the relevant
+                matching operation.
+            </dd>
+
+            <dt>Notification tokens</dt>
+            <dd>
+                While needed to deliver notifications.
+                Removed or invalidated as appropriate following
+                withdrawal of permission or account deletion.
+            </dd>
+
+            <dt>Safety reports and enforcement records</dt>
+            <dd>
+                Kept only as long as reasonably necessary for
+                investigations, abuse prevention, legal obligations
+                or legitimate disputes.
+            </dd>
+
+            <dt>Support communications</dt>
+            <dd>
+                Kept as reasonably necessary to resolve enquiries
+                and maintain appropriate records.
+            </dd>
+
+            <dt>Essential technical and authentication logs</dt>
+            <dd>
+                Kept only as reasonably necessary for security,
+                authentication and service operations.
+            </dd>
+
+            <dt>Backups</dt>
+            <dd>
+                Residual backup copies are restricted from ordinary
+                use and removed through secure backup rotation.
+            </dd>
+
+        </dl>
+
+        <h3>Information that may be kept after deletion</h3>
+
+        <p>
+            In limited circumstances, we may retain information
+            where reasonably necessary and legally permitted for:
+        </p>
+
+        <ul>
+            <li>Compliance with legal or regulatory obligations.</li>
+
+            <li>Preventing fraud, abuse or serious safety risks.</li>
+
+            <li>Investigating serious misconduct or security incidents.</li>
+
+            <li>Enforcing lawful account restrictions.</li>
+
+            <li>Resolving complaints, disputes or legal claims.</li>
+
+            <li>Complying with lawful preservation orders.</li>
+        </ul>
+
+        <p>
+            Retained information is limited to what is necessary,
+            protected from unrelated use and removed when the
+            reason for retaining it ends.
+        </p>
+
+        <p>
+            We will explain any specific lawful retention exception
+            affecting your deletion request where we are permitted
+            to do so.
+        </p>
+
+        <p>
+            Information that has been irreversibly de-identified
+            may be retained longer because it can no longer
+            reasonably identify you.
+        </p>
+    </section>
+
+    <section id="security">
+        <h2>12. Security and data breaches</h2>
+
+        <p>
+            We take reasonable steps to protect personal information
+            against misuse, loss, unauthorised access, modification
+            and disclosure.
+        </p>
+
+        <p>
+            Information transmitted between Kitty and its service
+            providers is encrypted in transit using HTTPS.
+        </p>
+
+        <p>
+            Our security approach includes secure authentication,
+            appropriate access restrictions and limiting access
+            to people who reasonably need information to operate,
+            maintain or protect the service.
+        </p>
+
+        <p>
+            No online service can guarantee absolute security.
+            Please protect access to your email account and
+            never share passwords or verification codes.
+        </p>
+
+        <h3>Data breaches</h3>
+
+        <p>
+            If we become aware of a suspected personal information
+            breach, we will assess the incident and take reasonable
+            steps to contain it, reduce harm and address its cause.
+        </p>
+
+        <p>
+            Where the Australian Notifiable Data Breaches scheme
+            applies and an eligible data breach occurs, we will
+            notify the Office of the Australian Information
+            Commissioner (OAIC) and affected individuals as
+            required by law.
+        </p>
+
+        <p>
+            Where appropriate, we will provide information about
+            practical steps you can take to protect yourself.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>13. Questions and privacy complaints</h2>
+
+        <p>
+            If you have a question about privacy, want to exercise
+            your rights or believe your information has been
+            handled incorrectly, please contact us.
+        </p>
+
+        <p>
+            <strong>Email:</strong><br>
+
+            <a href="mailto:soorajinrvs@gmail.com">
+                soorajinrvs@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Please explain your concern and the outcome you are
+            seeking. We may request reasonable identity verification
+            where necessary to protect your information.
+        </p>
+
+        <p>
+            We aim to provide a substantive response to privacy
+            complaints within 30 days. If a more complex matter
+            requires additional time, we will explain this to you.
+        </p>
+
+        <h3>Australian privacy regulator</h3>
+
+        <p>
+            If you are dissatisfied with our response, or we have
+            not responded within 30 days, you may be able to
+            complain to the Office of the Australian Information
+            Commissioner (OAIC).
+        </p>
+
+        <p>
+            The OAIC generally asks that you first raise your
+            complaint with the organisation concerned and give
+            it a reasonable opportunity to respond.
+        </p>
+
+        <p>
+            <a href="https://www.oaic.gov.au/privacy/privacy-complaints">
+                Visit the OAIC privacy complaints website
+            </a>
+        </p>
+    </section>
+
+    <section id="changes">
+        <h2>14. Changes to this policy</h2>
+
+        <p>
+            We may update this Privacy Policy when Kitty's
+            features, service providers, privacy practices
+            or legal obligations change.
+        </p>
+
+        <p>
+            We will update the date at the top of this page and
+            provide appropriate notice of material changes,
+            including an in-app or direct notice where appropriate.
+        </p>
+
+        <p>
+            If a new use of your personal information requires
+            fresh consent, we will ask for it before using the
+            information in that new way.
+        </p>
+
+        <p>
+            You can contact our privacy team to request an
+            available previous version of this policy.
+        </p>
+
+        <p>
+            Thank you for being part of Kitty. We believe that
+            meaningful connections should begin with respect,
+            personal choice and privacy.
+        </p>
+    </section>
+
+</main>
+
+<footer class="container">
+    <a class="brand" href="index.html" aria-label="Kitty">kitty.</a>
+
+    <p>Good company starts nearby.</p>
+
+    <p>
+        <a href="privacy.html">Privacy Policy</a>
+        &nbsp;&middot;&nbsp;
+        <a href="delete.html">Delete account</a>
+    </p>
+
+    <p>
+        Android available now &middot; iOS coming soon
+        <br>
+        For adults aged 18 and over.
+    </p>
+
+    <p>&copy; 2026 Kitty. All rights reserved.</p>
+</footer>
+
+</body>
 </html>
